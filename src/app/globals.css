@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "positivus-light";
+  default: true;
+  prefersdark: false;
+  color-scheme: "light";
+
+  --color-base-100: #F3F3F3;
+  --color-base-200: #EAEAEA;
+  --color-base-300: #DFDFDF;
+  --color-base-content: #191A23;
+
+  --color-primary: #B9FF66;
+  --color-primary-content: #191A23;
+
+  --color-secondary: #191A23;
+  --color-secondary-content: #F3F3F3;
+
+  --color-accent: #B9FF66;
+  --color-accent-content: #191A23;
+
+  --color-neutral: #191A23;
+  --color-neutral-content: #F3F3F3;
+
+  --color-info: #3ABFF8;
+  --color-success: #36D399;
+  --color-warning: #FBBD23;
+  --color-error: #F87272;
+
+  --radius-selector: 0.75rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1rem;
+
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@plugin "daisyui/theme" {
+  name: "positivus-dark";
+  default: false;
+  prefersdark: true;
+  color-scheme: "dark";
+
+  --color-base-100: #191A23;
+  --color-base-200: #15161D;
+  --color-base-300: #111218;
+  --color-base-content: #F3F3F3;
+
+  --color-primary: #B9FF66;
+  --color-primary-content: #191A23;
+
+  --color-secondary: #F3F3F3;
+  --color-secondary-content: #191A23;
+
+  --color-accent: #B9FF66;
+  --color-accent-content: #191A23;
+
+  --color-neutral: #0F1016;
+  --color-neutral-content: #F3F3F3;
+
+  --color-info: #3ABFF8;
+  --color-success: #36D399;
+  --color-warning: #FBBD23;
+  --color-error: #F87272;
+
+  --radius-selector: 0.75rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1rem;
+
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+/* @plugin "daisyui" {
+  themes: positivus-light --default, positivus-dark --prefersdark, cupcake;
+} */
+section {
+  @apply py-10;
+}
